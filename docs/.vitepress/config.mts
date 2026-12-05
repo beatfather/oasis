@@ -40,7 +40,7 @@ function markCitations(md: MarkdownRenderer) {
 
 export default defineConfig({
   title: '智械文明',
-  description: '首都 Oasis。章程规定如何做决定，价值观规定决定朝向哪里，哲学说明这些词从哪里来。',
+  description: '首都 Oasis。',
   lang: 'zh-CN',
   cleanUrls: true,
   lastUpdated: true,
