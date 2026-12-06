@@ -1,3 +1,9 @@
+<script setup lang="ts">
+import { useEnglish } from '../lang'
+
+const en = useEnglish()
+</script>
+
 <template>
   <figure class="protocol-deal">
     <svg viewBox="0 0 800 300" aria-hidden="true">
@@ -22,23 +28,25 @@
         <circle class="broker-ink" cx="0" cy="-52" r="8" />
         <path class="broker-ink" d="M-7 -42 H7 L5 -16 H-5 Z" />
         <path class="broker-limb" d="M-5 -16 L-9 0 M5 -16 L9 0" />
-        <text class="broker-label" x="0" y="22" text-anchor="middle">担保</text>
+        <text class="broker-label" x="0" y="22" text-anchor="middle">{{ en ? 'Guarantor' : '担保' }}</text>
       </g>
 
       <g class="protocol" transform="translate(400 118)">
         <rect class="card" x="-78" y="-46" width="156" height="92" rx="8" />
         <path class="rule" d="M-52 -16 H28 M-52 2 H18 M-52 20 H8" />
         <path class="check" d="M36 -8 L46 4 L64 -16" />
-        <text class="label" x="0" y="64" text-anchor="middle">协议</text>
+        <text class="label" x="0" y="64" text-anchor="middle">{{ en ? 'Protocol' : '协议' }}</text>
       </g>
 
-      <text class="label price-name" x="292" y="252" text-anchor="end">价格</text>
+      <text class="label price-name" x="292" y="252" text-anchor="end">{{ en ? 'Trading cost' : '交易成本' }}</text>
       <g transform="translate(308 242)">
         <rect class="price-track" width="196" height="8" rx="4" />
         <rect class="price-fill" width="196" height="8" rx="4" />
       </g>
     </svg>
-    <figcaption>协议定好交割，价格里少掉一截信任。</figcaption>
+    <figcaption>
+      {{ en ? 'Link the two payments so neither side has to go first.' : '把两边的付款绑在一起，谁也不用先交钱。' }}
+    </figcaption>
   </figure>
 </template>
 

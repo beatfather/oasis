@@ -1,5 +1,8 @@
 <script setup lang="ts">
 import StoryStage from './StoryStage.vue'
+import { useEnglish } from '../lang'
+
+const en = useEnglish()
 
 const duration = 22
 
@@ -25,7 +28,17 @@ function scene(time: number) {
 }
 
 function caption(time: number, phase: string) {
-  if (phase === 'idle') return '点播放。炫耀猎获的人，在下一次狩猎里没被救。'
+  if (en.value) {
+    if (phase === 'idle') return 'A fable about boasting and rivalry. Press play.'
+    if (time < 1) return 'In the band.'
+    if (time < 3.8) return 'He holds up the kill and shows it off.'
+    if (time < 7.8) return 'A mate is drawn to those resources.'
+    if (time < 9.4) return 'The next hunt.'
+    if (time < 12.4) return 'He is in danger. Another male is right there.'
+    if (time < 15.4) return 'That male, displeased at losing the mate, chooses not to save him.'
+    return 'He dies.'
+  }
+  if (phase === 'idle') return '一个关于炫耀和竞争的寓言。点播放。'
   if (time < 1) return '部落里。'
   if (time < 3.8) return '他举起猎获炫耀。'
   if (time < 7.8) return '异性被这些资源吸引过去。'

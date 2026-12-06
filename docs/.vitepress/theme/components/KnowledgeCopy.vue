@@ -1,3 +1,9 @@
+<script setup lang="ts">
+import { useEnglish } from '../lang'
+
+const en = useEnglish()
+</script>
+
 <template>
   <figure class="knowledge-copy">
     <svg viewBox="0 0 800 300" aria-hidden="true">
@@ -23,7 +29,7 @@
         <rect x="188" y="118" width="90" height="12" />
         <rect class="leaf" x="189" y="106" width="88" height="10" />
       </g>
-      <text class="label" x="232" y="248" text-anchor="middle">十来年</text>
+      <text class="label" x="232" y="248" text-anchor="middle">{{ en ? 'Years of schooling' : '多年教育' }}</text>
 
       <g class="file" transform="translate(470 92)">
         <path class="sheet-body" d="M0 8 Q0 0 8 0 H46 L72 26 V112 Q72 120 64 120 H8 Q0 120 0 112 Z" />
@@ -54,9 +60,11 @@
         <path class="sheet-body" d="M0 6 Q0 0 6 0 H34 L52 18 V78 Q52 84 46 84 H6 Q0 84 0 78 Z" />
         <path class="fold" d="M34 0 L52 18 H40 Q34 18 34 12 Z" />
       </g>
-      <text class="label" x="600" y="248" text-anchor="middle">几分钟</text>
+      <text class="label" x="600" y="248" text-anchor="middle">{{ en ? 'Copy a file' : '复制文件' }}</text>
     </svg>
-    <figcaption>十来年的教育，对机械是几分钟的复制。</figcaption>
+    <figcaption>
+      {{ en ? 'Once knowledge is encoded, copies do not have to be made from scratch.' : '知识写成文件后，每一份副本不必从头做起。' }}
+    </figcaption>
   </figure>
 </template>
 

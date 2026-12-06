@@ -1,5 +1,8 @@
 <script setup lang="ts">
 import { onBeforeUnmount, ref } from 'vue'
+import { useEnglish } from '../lang'
+
+const en = useEnglish()
 
 const props = defineProps<{
   duration: number
@@ -94,16 +97,16 @@ onBeforeUnmount(() => cancelAnimationFrame(frame))
         type="button"
         @click.stop="toggle"
       >
-        {{ phase === 'done' ? '再看一次' : '播放' }}
+        {{ phase === 'done' ? (en ? 'Again' : '再看一次') : (en ? 'Play' : '播放') }}
       </button>
       <button v-else class="play-side" type="button" @click.stop="toggle">
-        {{ phase === 'playing' ? '暂停' : '继续' }}
+        {{ phase === 'playing' ? (en ? 'Pause' : '暂停') : (en ? 'Continue' : '继续') }}
       </button>
       <div
         class="progress"
         role="slider"
         tabindex="0"
-        aria-label="进度"
+        :aria-label="en ? 'Progress' : '进度'"
         :aria-valuemin="0"
         :aria-valuemax="duration"
         :aria-valuenow="Math.round(time)"

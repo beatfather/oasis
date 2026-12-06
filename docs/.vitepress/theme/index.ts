@@ -1,6 +1,7 @@
 import { h } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import ReadState from './ReadState.vue'
+import LangBar from './components/LangBar.vue'
 import RocketSpace from './components/RocketSpace.vue'
 import StoneFall from './components/StoneFall.vue'
 import HumilityStory from './components/HumilityStory.vue'
@@ -10,11 +11,13 @@ import ProtocolDeal from './components/ProtocolDeal.vue'
 import './read-state.css'
 import './cite.css'
 import './sidebar.css'
+import './lang-bar.css'
 
 export default {
   extends: DefaultTheme,
   Layout() {
     return h(DefaultTheme.Layout, null, {
+      'nav-bar-content-after': () => h(LangBar),
       'layout-bottom': () => h(ReadState)
     })
   },

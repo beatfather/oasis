@@ -1,5 +1,8 @@
 <script setup lang="ts">
 import RocketGlyph from './RocketGlyph.vue'
+import { useEnglish } from '../lang'
+
+const en = useEnglish()
 
 const stars = Array.from({ length: 54 }, (_, i) => {
   const x = Math.sin(i * 12.9898) * 43758.5453
@@ -50,7 +53,7 @@ const stars = Array.from({ length: 54 }, (_, i) => {
       </g>
 
       <circle class="boundary" cx="148" cy="214" r="52" />
-      <text class="boundary-label" x="148" y="286" text-anchor="middle">边界</text>
+      <text class="boundary-label" x="148" y="286" text-anchor="middle">{{ en ? 'What we know' : '已知' }}</text>
       <use class="route" href="#rocket-route" />
 
       <g class="rocket-flying">
@@ -71,7 +74,9 @@ const stars = Array.from({ length: 54 }, (_, i) => {
         <RocketGlyph />
       </g>
     </svg>
-    <figcaption>从写明的边界出发，飞进还没有结论的地方。</figcaption>
+    <figcaption>
+      {{ en ? 'Go farther and see what the old map left out.' : '看得更远，才知道原先那张图漏了什么。' }}
+    </figcaption>
   </figure>
 </template>
 

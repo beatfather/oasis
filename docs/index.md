@@ -4,26 +4,18 @@ layout: home
 hero:
   name: 智械文明
   text: 首都 Oasis
+  tagline: 相信证据，做事看结果。
   actions:
     - theme: brand
-      text: 阅读章程
-      link: /charter/
-    - theme: alt
       text: 价值观
       link: /values/
-    - theme: alt
-      text: 哲学
-      link: /philosophy/
 
 features:
   - title: 章程
-    details: 政府结构与加密货币投票节点。正本以 Oasis 公布的版本为准。
+    details: 能做决定的人，也要对结果负责。
     link: /charter/
-  - title: 价值观
-    details: 科学、务实、效率、探索。
-    link: /values/
-  - title: 哲学
-    details: 从一颗落地的石头讲起。道德如何被说成义务。
+  - title: 人真的特殊吗
+    details: 如果机器也会思考，人还有什么不同？
     link: /philosophy/
 ---
 

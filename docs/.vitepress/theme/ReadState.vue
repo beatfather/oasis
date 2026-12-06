@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { nextTick, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
 import { useRoute, useRouter } from 'vitepress'
+import { useEnglish } from './lang'
+
+const en = useEnglish()
 
 const STORAGE_KEY = 'oasis-read-state-v2'
 const DWELL_MS = 800
@@ -314,9 +317,9 @@ watch(() => route.path, () => {
 
 <template>
   <div v-if="hunks.length" class="oasis-diff-nav">
-    <span>{{ cursor + 1 }} / {{ hunks.length }} 处更新</span>
-    <button type="button" @click="go(-1)">上一条</button>
-    <button type="button" @click="go(1)">下一条</button>
-    <button type="button" class="primary" @click="acknowledge">标为已读</button>
+    <span>{{ cursor + 1 }} / {{ hunks.length }} {{ en ? 'changes' : '处更新' }}</span>
+    <button type="button" @click="go(-1)">{{ en ? 'Previous' : '上一条' }}</button>
+    <button type="button" @click="go(1)">{{ en ? 'Next' : '下一条' }}</button>
+    <button type="button" class="primary" @click="acknowledge">{{ en ? 'Mark as read' : '标为已读' }}</button>
   </div>
 </template>
