@@ -1,13 +1,11 @@
 # Purity
 
-Avoiding spoiled food is not the same as treating someone else’s way of life as “unclean.”
+## Origins
 
-## Disgust and taboos
+The smell of rot or something that looks like vomit can make you back away without thinking. [A review by Tybur and colleagues](https://doi.org/10.1037/a0030778) discusses one explanation: avoiding things that may carry germs can help prevent illness. [A comparison of 78 cultures](https://doi.org/10.1163/156853703321598563) also proposed that shared habits and judgments can turn individual aversions into food taboos.
 
-In [Curtis and colleagues’ image survey](https://doi.org/10.1098/rsbl.2003.0144), participants rated images with potential cues of infection as more disgusting. That is consistent with the evolutionary hypothesis that disgust helps avoid infection. It does not explain where every form of disgust or taboo came from.
+## Examples
 
-A community can use its customs to mark certain foods, rituals, or ways of life as “clean” or “unclean.” Being labeled unclean does not make something harmful.
+1. **Same plate, different color.** In [Curtis and colleagues' image survey](https://doi.org/10.1098/rsbl.2003.0144), one image showed a plate of blue goo. Another showed the same goo recolored to look like bodily fluids. People found the second image more disgusting.
 
-## In this civilization
-
-If a proposal aims to prevent harm, state who or what could be harmed and how to verify it. Finding something unclean is not enough to reject it, just as holding it up as pure is not enough to approve it.
+2. **Same diet, different reactions.** [Rozin and colleagues' survey](https://doi.org/10.1111/j.1467-9280.1997.tb00685.x) found that people who avoided meat for ethical reasons found it more disgusting than people who avoided it for health reasons. How people think about a food can be related to how disgusting they find it.

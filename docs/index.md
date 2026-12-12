@@ -15,7 +15,7 @@ features:
     details: 能做决定的人，也要对结果负责。
     link: /charter/
   - title: 人真的特殊吗
-    details: 如果机器也会思考，人还有什么不同？
+    details: 从演化和群居生活，看亲缘、互惠和忠贞是怎么来的。
     link: /philosophy/
 ---
 

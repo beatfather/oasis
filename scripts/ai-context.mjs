@@ -22,9 +22,9 @@ const pages = [
   'philosophy/kin.md',
   'philosophy/reciprocity.md',
   'philosophy/loyalty.md',
-  'philosophy/compassion.md',
   'philosophy/honesty.md',
-  'philosophy/purity.md'
+  'philosophy/purity.md',
+  'philosophy/emotions.md'
 ]
 
 function clean(text) {

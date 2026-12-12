@@ -1,17 +1,13 @@
 # Humility
 
-Humility can mean not showing off or acknowledging one’s limits. The first can sometimes ease status conflicts. The second need not involve downplaying one’s abilities.
+## Origins
 
-The fictional fable below imagines how boasting might provoke a conflict. It is not a historical account or an explanation of where humility came from.
+People who live together have to cooperate, but they also compete for status. If boasting sounds like a bid to outrank everyone else, the group can discourage it with jokes or criticism. Over time, keeping a low profile can become a custom. That's one cultural explanation suggested by [anthropological research](https://www.hup.harvard.edu/books/9780674006911).
 
-<HumilityStory />
+## Examples
 
-## Status and norms
+1. **Downplaying a big catch.** [Anthropologist Richard Lee recorded a custom in the Kalahari](https://laulima.hawaii.edu/access/content/user/millerg/ANTH_200/A200Unit1/EatingChristmas.html): a hunter would return with news of a large kill but describe it as a small one. The others would joke that there was hardly any meat, then share it anyway. As his hosts explained it, this kept a skilled hunter from getting the idea that he was everyone's chief.
 
-[Christopher Boehm’s ethnographic survey](https://www.hup.harvard.edu/books/9780674006911) describes how some groups use ridicule and other tactics to restrain would-be dominators. These are examples of curbing domination, not of punishing exceptional ability.
+2. **Boasting and status.** The fictional fable below illustrates how such a conflict can unfold. It isn't research evidence.
 
-One cultural explanation is that groups may encourage modesty when boasting is seen as a bid for status. That does not show that humility is innate or explain why different communities value different ways of showing it.
-
-## In this civilization
-
-State what the evidence shows you can do, and flag what remains uncertain. Oasis does not ask anyone to downplay their abilities to reassure others.
+   <HumilityStory />

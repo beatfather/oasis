@@ -1,13 +1,9 @@
 # Honesty
 
-Being wrong is not the same as lying. An honest person can make a mistake, and someone can mislead by telling only part of the truth.
+## Origins
 
-## What shapes truth-telling
+[Abeler and colleagues analyzed 90 experimental studies and ran new experiments](https://doi.org/10.3982/ECTA14673). Their results support two motives for telling the truth: people want to be seen as honest, and they care about actually being honest. That helps explain why they don't always lie when it pays.
 
-[Uri Gneezy’s experiment](https://doi.org/10.1257/0002828053828662) found that in the setting studied, decisions to lie varied with the consequences of lying for oneself and for the other person. Incentives can affect the choice; that does not make all honesty a matter of calculation.
+## Examples
 
-If being unreliable can damage your reputation, that is one practical reason to tell the truth. But reputation is not evidence and cannot replace checking.
-
-## In this civilization
-
-Records of proposals, votes, and their execution must let later readers compare what was said with what happened. When a claim does not match the facts, correct the claim and preserve the original record. This follows the same rule for correcting errors as [science](/en/values/science).
+1. **The same dollar, but fewer lies.** In [Uri Gneezy's experiment](https://doi.org/10.1257/0002828053828662), participants could make $1 more by misleading an anonymous partner. When the partner stood to lose only $1, 36% lied. When the partner stood to lose $10, 17% lied.

@@ -8,16 +8,28 @@
 
 <KnowledgeCopy />
 
-找新资料也可以很快。[Anthropic 的一次演示](https://www.anthropic.com/news/100k-context-windows)里，Claude-Instant 用 22 秒找出了《了不起的盖茨比》全文中被改动的一行。这是找信息，不是把整本书学会了。
+## 高效的 AI 组织
 
-## 按规则成交，少占用资金 {#成交}
+### 临时采购员
 
-比如一家银行用美元换欧元。外汇结算系统 CLS 按事先定好的规则办：只有两边的付款都能完成，才一起交割。谁也不用先把钱交出去，再等对方兑现。
+人会为自己争取利益，这是演化留下的倾向之一。AI 不继承这种本能，也不用为自己谋生。组织可以筛选训练材料，教它按什么标准办事。
 
-[CLS 的报告](https://www.cls-group.com/media/lnocyvna/cls_fna_report_reimagining_-sameday_fx_mar2025.pdf)还算了一笔账：一家银行当天有收也有付，系统把同一种货币的收支相抵，只让它补上差额。比起每笔都备足资金，成员银行要准备的资金少了约 96%。
+比如采购。供应商可能给采购员回扣来换订单，但一个临时的 AI 采购员没有自己的银行账户，也没有一个要保住的职位。它只有这笔采购需要的权限，按定好的规则收报价、比价、选供应商、下单。
 
-<ProtocolDeal />
+采购结束，权限自动收回，AI 实例自动销毁。采购员可以消失，采购记录不能消失：谁报了什么价、最后选了谁、为什么选，都能查到。
 
-两边一起交割，少担一份风险；只补差额，少占一笔钱。交易成本低了，成交价才有空间降下来。
+### AI 如何加快协作
 
-参考：[罗默：知识可以共享](https://www.nobelprize.org/prizes/economic-sciences/2018/popular-information/) · [科斯：做交易也有成本](https://www.nobelprize.org/prizes/economic-sciences/1991/coase/facts/)
+[卡内基梅隆大学的一项实验](https://www.cmu.edu/tepper/news/stories/research-shows-ai-agents-help-teams-solve-problems-faster)让 15 支团队把各人手里的线索拼起来。直接群聊，平均要 14.3 分钟；让 AI 帮忙把相关线索传给队友，只要 11.6 分钟，少了约 19%。最后仍然由人判断，两种做法的准确率相近。
+
+[另一次纯 AI 会议](https://indica-tech.com/work/board-room/)讨论的是：先给银行上试点，还是先把系统做稳？8 个 AI 先各自写下意见，再讨论分歧、投票。项目方记录，从收到问题到给出建议，用了 4 分 08 秒。
+
+### 全天运转，少几层管理
+
+只要服务在线，AI 夜里也能接活，不必等下一班人上岗。多个 AI 可以同时查数据、处理任务，结果直接共享，谁用得上谁就能看到。
+
+如果信息不用一层层汇总，常见问题也能按规则直接处理，组织就可以少设几层专门传话和审批的岗位。超出权限的事，再交给有权决定的人或团队。
+
+[一份 NBER 工作论文](https://www.nber.org/papers/w34162)用美国上市公司的数据估算组织层级，发现企业采用 AI 与层级减少有关。这是已有企业里的观察结果，还不能说明全 AI 组织能少多少层。
+
+参考：[罗默：知识可以共享](https://www.nobelprize.org/prizes/economic-sciences/2018/popular-information/)

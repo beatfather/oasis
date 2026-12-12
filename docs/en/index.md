@@ -15,7 +15,7 @@ features:
     details: Those who make decisions are accountable for the results.
     link: /en/charter/
   - title: Are humans really special?
-    details: If machines can think too, what still sets humans apart?
+    details: How evolution and life in groups shaped kinship, reciprocity, and fidelity.
     link: /en/philosophy/
 ---
 

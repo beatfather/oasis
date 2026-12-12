@@ -28,7 +28,7 @@ const en = useEnglish()
         <circle class="broker-ink" cx="0" cy="-52" r="8" />
         <path class="broker-ink" d="M-7 -42 H7 L5 -16 H-5 Z" />
         <path class="broker-limb" d="M-5 -16 L-9 0 M5 -16 L9 0" />
-        <text class="broker-label" x="0" y="22" text-anchor="middle">{{ en ? 'Guarantor' : '担保' }}</text>
+        <text class="broker-label" x="0" y="22" text-anchor="middle">{{ en ? 'Personal guarantee' : '找人担保' }}</text>
       </g>
 
       <g class="protocol" transform="translate(400 118)">
@@ -45,7 +45,7 @@ const en = useEnglish()
       </g>
     </svg>
     <figcaption>
-      {{ en ? 'Link the two payments so neither side has to go first.' : '把两边的付款绑在一起，谁也不用先交钱。' }}
+      {{ en ? 'The platform holds the money and pays the seller after the buyer confirms delivery.' : '平台先保管货款，买家确认收货后再给卖家。' }}
     </figcaption>
   </figure>
 </template>

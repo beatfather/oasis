@@ -153,12 +153,12 @@ export default defineConfig({
                   { text: '谦虚', link: '/philosophy/humility' },
                   { text: '亲缘', link: '/philosophy/kin' },
                   { text: '互惠', link: '/philosophy/reciprocity' },
-                  { text: '忠诚', link: '/philosophy/loyalty' },
-                  { text: '同情', link: '/philosophy/compassion' },
+                  { text: '忠贞', link: '/philosophy/loyalty' },
                   { text: '诚实', link: '/philosophy/honesty' },
                   { text: '纯洁', link: '/philosophy/purity' }
                 ]
-              }
+              },
+              { text: '智能与感知', link: '/philosophy/emotions' }
             ]
           }
         ],
@@ -223,12 +223,12 @@ export default defineConfig({
                   { text: 'Humility', link: '/en/philosophy/humility' },
                   { text: 'Kin', link: '/en/philosophy/kin' },
                   { text: 'Reciprocity', link: '/en/philosophy/reciprocity' },
-                  { text: 'Loyalty', link: '/en/philosophy/loyalty' },
-                  { text: 'Compassion', link: '/en/philosophy/compassion' },
+                  { text: 'Fidelity', link: '/en/philosophy/loyalty' },
                   { text: 'Honesty', link: '/en/philosophy/honesty' },
                   { text: 'Purity', link: '/en/philosophy/purity' }
                 ]
-              }
+              },
+              { text: 'Intelligence and perception', link: '/en/philosophy/emotions' }
             ]
           }
         ],
